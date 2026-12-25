@@ -1,0 +1,10 @@
+data/*
+!data/README.md
+*.csv
+*.parquet
+*.pkl
+*.zip
+.venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
